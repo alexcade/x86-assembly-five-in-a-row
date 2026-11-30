@@ -88,3 +88,10 @@ x86-assembly-five-in-a-row/
 ├── src/
 │   └── game_logic.asm    # Complete 32-bit x86 MASM game logic & C ABI bindings
 └── README.md
+````
+---
+
+## Author
+* **Alex Cadevall** — [GitHub](https://github.com/alexcade)
+
+*Developed as part of the Computer Structure (Estructura de Computadors) coursework in the Computer Engineering degree at Universitat Autònoma de Barcelona (UAB).*
